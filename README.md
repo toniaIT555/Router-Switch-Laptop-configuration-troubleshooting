@@ -59,5 +59,8 @@ Success rate: 75-100%
 -  **`write memory`** saves your configuration permanently — don't forget to run it before you power off!
    *Troubleshooting is part of learning** — it's okay if things don't work on the first try
 
+-  **Fixed! Changed from APIPA to static IP**
+  • Previously: 169.254.189.17 (APIPA — couldn't reach network)
+  • Changed to: 192.168.100.10 (Static IP — now connected!)
 ---
 
